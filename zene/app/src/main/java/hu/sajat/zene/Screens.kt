@@ -99,7 +99,7 @@ fun TikTokScreen(vm: AppViewModel, visible: Boolean, modifier: Modifier) {
     var target by remember { mutableStateOf("") }
 
     Box(modifier) {
-        AndroidView(Modifier.fillMaxSize(), factory = { ctx ->
+        AndroidView(modifier = Modifier.fillMaxSize(), factory = { ctx ->
             WebView(ctx).apply {
                 settings.javaScriptEnabled = true
                 settings.domStorageEnabled = true
